@@ -27,5 +27,4 @@ A live-streaming studio for Frostline and Pacific Railroad broadcasts. It builds
 ## Follow along
 
 - [Rayron VR on YouTube](https://www.youtube.com/channel/UCuyjaxhnaSWOvl01Wbk1h4g)
-- [@RayronVR on X](https://x.com/RayronVR)
 - [Support Rayron VR on Ko-fi](https://ko-fi.com/rayronvr)
