@@ -21,7 +21,7 @@ A companion program that connects the layout's DCC command station to the FPR so
 *Windows · In development*
 
 ### FPR Dashboard
-A live-streaming studio for Frostline and Pacific Railroad broadcasts. It builds scenes from cameras, media, and graphics, can show the live FPR CTC layout view, and is designed to stream to YouTube, Twitch, Kick, and Rumble.
+The ultimate OBS for model railroaders. It's a live-streaming studio built for Frostline and Pacific Railroad broadcasts: it builds scenes from cameras, media, and graphics, can show the live FPR CTC layout view, and is designed to stream to YouTube, Twitch, Kick, and Rumble.
 *Windows · In development*
 
 ## Follow along
